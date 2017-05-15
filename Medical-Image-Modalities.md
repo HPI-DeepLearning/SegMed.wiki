@@ -6,7 +6,7 @@ May 15th, we will discuss and learn about diffrent medical image modalities and 
 
 **MRI:** Magnetic Resonance Imaging  is a medical imaging technology that uses radio waves and a magnetic field to create detailed images of organs and tissues. MRI has proven to be highly effective in diagnosing a number of conditions by showing the difference between normal and diseased soft tissues of the body.
 
-**PET: **Positron Emission Tomography is a nuclear imaging technique that provides physicians with information about how tissues and organs are functioning. PET, often used in combination with CT imaging, uses a scanner and a small amount of radiopharmaceuticals which is injected into a patient’s vein to assist in making detailed, computerized pictures of areas inside the body.
+**PET** : Positron Emission Tomography is a nuclear imaging technique that provides physicians with information about how tissues and organs are functioning. PET, often used in combination with CT imaging, uses a scanner and a small amount of radiopharmaceuticals which is injected into a patient’s vein to assist in making detailed, computerized pictures of areas inside the body.
 
 **ultrasound:** Diagnostic ultrasound, also known as medical sonography or ultrasonography, uses high frequency sound waves to create images of the inside of the body. The ultrasound machine sends sound waves into the body and is able to convert the returning sound echoes into a picture. Ultrasound technology can also produce audible sounds of blood flow, allowing medical professionals to use both sounds and visuals to assess a patient’s health.
 
